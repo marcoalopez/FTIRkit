@@ -44,7 +44,7 @@ FTIRkit requires **Python 3.10 or later** and depends on NumPy, SciPy, Pandas, C
 
 In preparation.
 
-## **PyRockWave wiki**
+## **FTIRkit wiki**
 
 In preparation.
 
