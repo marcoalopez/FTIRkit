@@ -1,5 +1,5 @@
 # FTIRkit
-A Python package to estimate crystal orientation and synthesis of principal axis spectra using polarized μ-FTIR data. FTIRkit is in beta and not yet released. There is, as yet, no installation guide or detailed documentation, apart from the documentation included with each function in the source code and that provided in the PROJECT_OVERVIEW.md file. You are welcome to explore it and use it at your own risk.
+A Python package to estimate crystal orientation and synthesis of principal axis spectra using polarized μ-FTIR data. Warning, FTIRkit is still in beta. There is, as yet, no installation guide or detailed documentation, apart from the documentation included with each function in the source code and that provided in the PROJECT_OVERVIEW.md file. You are welcome to explore it and use it at your own risk.
 
 Currently the project has the following modules and layout:
 
